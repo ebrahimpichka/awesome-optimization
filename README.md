@@ -297,6 +297,7 @@ Check out [**More of Prof. Bertsekas's Books**](https://www.mit.edu/~dimitrib/bo
 - [**Scipy Optimize**](https://docs.scipy.org/doc/scipy/tutorial/optimize.html)
 - [**jeans**](https://github.com/cmccomb/jeans) - Genetic and multi-objective optimization algorithms in **Rust**.
 - [**topopt**](https://github.com/cmccomb/topopt-rs) - Topology optimization in pure **Rust**, based on Sigmund's 99-line MATLAB implementation.
+- [**optimaru**](https://github.com/optimaru/optimaru) - Open-source metaheuristic engine in **C++** with **Python** bindings: 24 ready-made models for routing, scheduling, packing and assignment, benchmarked against OR-Tools.
 
 
 ## **Other Resources**
