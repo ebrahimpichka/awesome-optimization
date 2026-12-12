@@ -274,6 +274,7 @@ Check out [**More of Prof. Bertsekas's Books**](https://www.mit.edu/~dimitrib/bo
 - [lp_solve](http://lpsolve.sourceforge.net/) - (Mixed Integer) Linear Programming solver
 - [SCIP](https://www.scipopt.org/) - Solving Constraint Integer Programs
 - [DIDP](https://didp.ai) - Domain-Independent Dynamic Programming
+- [FacetEx](https://github.com/Facetex/facetex) - Open-source exact-rational C11/GMP solver for LP, QP, SOCP, and SDP with independent SHA-256 optimality certificates and Python/CVXPY bindings
 
 #### Benchmarks
 
