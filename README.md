@@ -342,6 +342,8 @@ Advanced evolutionary computation library built directly on top of PyTorch, crea
 efficient library for differentiable optimization built upon PyTorch.
 - [qqa](https://github.com/Yuma-Ichikawa/QQA4CO):\
 GPU-parallel **Quasi-Quantum Annealing** toolkit for QUBO and Ising combinatorial optimisation in PyTorch, with PI-GNN / CPRA neural backends, a Simulated Annealing baseline, a 17-class problem catalogue and a Streamlit dashboard. Released on PyPI as `qqa`.
+- [np-lab](https://github.com/simomistralii/np-lab):\
+A Python lab for comparing NP-hard problem solvers (SAT, TSP, knapsack, vertex cover and others) with reproducible benchmarks.
 
 ## **Contribution Guidelines**
 
