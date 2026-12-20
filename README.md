@@ -294,6 +294,7 @@ Check out [**More of Prof. Bertsekas's Books**](https://www.mit.edu/~dimitrib/bo
 - [**Pyomo**](http://www.pyomo.org/) - Open source modeling library for **Python**.
 - [**PuLP**](https://coin-or.github.io/pulp/) - Open source modeling library for **Python**.
 - [**PyOptInterface**](https://github.com/metab0t/PyOptInterface) - Efficient modeling interface for mathematical optimization in **Python**.
+- [**conicfolio**](https://github.com/Anagatam/conicfolio) | [docs](https://docs.conicfolio.com) - Apache-2.0 Python SDK and stateless cloud API unifying calibrated probabilistic forecasting (**Krama**), causal econometrics & tail-risk inference (**Sankhya**), and certified mathematical optimization (**Parama**) across 18 industries, with automated infeasibility repair (`Heal-IIS`) and SHA-256 verification certificates.
 - [**Scipy Optimize**](https://docs.scipy.org/doc/scipy/tutorial/optimize.html)
 - [**jeans**](https://github.com/cmccomb/jeans) - Genetic and multi-objective optimization algorithms in **Rust**.
 - [**topopt**](https://github.com/cmccomb/topopt-rs) - Topology optimization in pure **Rust**, based on Sigmund's 99-line MATLAB implementation.
