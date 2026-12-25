@@ -297,7 +297,7 @@ Check out [**More of Prof. Bertsekas's Books**](https://www.mit.edu/~dimitrib/bo
 - [**Scipy Optimize**](https://docs.scipy.org/doc/scipy/tutorial/optimize.html)
 - [**jeans**](https://github.com/cmccomb/jeans) - Genetic and multi-objective optimization algorithms in **Rust**.
 - [**topopt**](https://github.com/cmccomb/topopt-rs) - Topology optimization in pure **Rust**, based on Sigmund's 99-line MATLAB implementation.
-
+- [**qnsai-constraint-bench**](https://github.com/ofraMesseJ/qnsai-constraint-bench) - Zero-dependency **Rust** QUBO geometric annealing optimizer and deterministic neuro-symbolic safety envelope verifier (288.9 ns/op) with C-ABI FFI and ROS 2 Twist guard example (MIT).
 
 ## **Other Resources**
 
