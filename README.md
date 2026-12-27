@@ -297,6 +297,7 @@ Check out [**More of Prof. Bertsekas's Books**](https://www.mit.edu/~dimitrib/bo
 - [**Scipy Optimize**](https://docs.scipy.org/doc/scipy/tutorial/optimize.html)
 - [**jeans**](https://github.com/cmccomb/jeans) - Genetic and multi-objective optimization algorithms in **Rust**.
 - [**topopt**](https://github.com/cmccomb/topopt-rs) - Topology optimization in pure **Rust**, based on Sigmund's 99-line MATLAB implementation.
+- [**strategic-program-planner**](https://github.com/Kursat6155/strategic-program-planner) - Resource-constrained project scheduling (RCPSP) in **Python**: exact MILP, priority rules and Monte Carlo schedule risk, tested on PSPLIB.
 
 
 ## **Other Resources**
