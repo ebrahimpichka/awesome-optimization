@@ -297,6 +297,7 @@ Check out [**More of Prof. Bertsekas's Books**](https://www.mit.edu/~dimitrib/bo
 - [**Scipy Optimize**](https://docs.scipy.org/doc/scipy/tutorial/optimize.html)
 - [**jeans**](https://github.com/cmccomb/jeans) - Genetic and multi-objective optimization algorithms in **Rust**.
 - [**topopt**](https://github.com/cmccomb/topopt-rs) - Topology optimization in pure **Rust**, based on Sigmund's 99-line MATLAB implementation.
+- [**annealkit**](https://github.com/Alisama20/annealkit) - General optimization for **Python**: numbers and options with limits, slow simulators, several costs, tours, vehicle routes, job shops and cutting plates.
 
 
 ## **Other Resources**
